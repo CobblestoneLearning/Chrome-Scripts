@@ -5,7 +5,7 @@
     const SGD_VERSION = '2.1.0';
     const SGD_RELEASE = '2026-06-01';
 
-    // Cobblestone Learning brand assets — see ~/.claude/skills/cobblestone-brand
+    // Cobblestone Learning brand assets — see ~/.claude-cobblestone/skills/cobblestone-brand
     // Logo is a lightweight inline-SVG wordmark (brand cyan/blue, Montserrat fallback) so the
     // dashboard stays on-brand and self-contained without the old ~230KB base64 payload.
     const CBL_LOGO = `data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 178 56'><g><rect x='2' y='14' width='13' height='13' rx='3' fill='%2327AAE1'/><rect x='17' y='14' width='13' height='13' rx='3' fill='%230074B4'/><rect x='2' y='29' width='13' height='13' rx='3' fill='%230074B4'/><rect x='17' y='29' width='13' height='13' rx='3' fill='%2327AAE1'/></g><text x='40' y='27' font-family='Montserrat,Helvetica,Arial,sans-serif' font-size='19' font-weight='700' fill='%233D3D3D'>Cobblestone</text><text x='40' y='45' font-family='Montserrat,Helvetica,Arial,sans-serif' font-size='14' font-weight='600' letter-spacing='0.5' fill='%2327AAE1'>Learning</text></svg>`;
