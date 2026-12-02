@@ -15,20 +15,20 @@ The script catalog below is regenerated automatically by GitHub Actions on every
 Add an `OPENAI_API_KEY` repository secret (Settings → Secrets and variables → Actions). Optionally override the model with an `OPENAI_MODEL` repo variable. The workflow uses the default `GITHUB_TOKEN` to commit the regenerated README, so no PAT is needed unless branch protection rules block bot pushes to `main`.
 
 <!-- AUTO-GENERATED:START — do not edit below this line -->
-<!-- Last generated: 2026-11-27T05:52:07.371Z -->
+<!-- Last generated: 2026-12-02T07:53:27.647Z -->
 
 ## Scripts
 
 ### `better-sg-reports.js`
 
-Adds a branded, interactive SiteGround resource-usage dashboard to Site Tools. It captures SiteGround statistics responses, then visualizes CPU, executions, cores, memory, site rankings, health alerts, trends, and before/after difference-in-differences analyses, with CSV export and print-ready reports.
+Intercepts SiteGround Site Tools statistics responses and builds an interactive Cobblestone-branded dashboard for server health, per-site CPU and execution usage, trends, memory, and before/after fix analysis. It also supports CSV and raw API exports, plain-English explanations, site exclusions, comparison groups, and print-ready reports.
 
 **Usage**
 
-- Run it while logged in to SiteGround Site Tools, then open the Statistics panels and cycle through CPU Seconds, Program Executions, CPU Core Usage, and Memory Usage views so it can capture the required daily, hourly, and short-interval API responses.
-- Click “Open Dashboard” in the waiting panel after at least CPU Seconds → Last Month and CPU Core Usage → Last Month are captured; the most complete dashboard requires all 10 report captures.
-- The script intercepts authenticated requests to `uapi.siteground.com`, loads ECharts from cdnjs, and stores settings, exclusions, comparison groups, and historical rollups in browser `localStorage`; it also mutates the page by adding a full-screen dashboard.
-- Use the dashboard controls to export CSV/raw JSON, copy summaries, or generate print/PDF reports; comparison-group editing prompts for site domains, and report generation opens a new window that may be blocked by the browser.
+- Run it while logged into SiteGround Site Tools, then open the Statistics views for CPU Seconds, Program Executions, CPU Core Usage, and Memory Usage; the script captures the corresponding daily, hourly, and recent-data responses as you visit them.
+- Click Open Dashboard in the waiting panel after at least CPU Seconds → Last Month and CPU Core Usage → Last Month are captured; the full dashboard works best after all 10 expected reports are available.
+- Use the Health, Sites, Before/After, Trends, Raw, and Guide tabs to inspect data, configure fix dates and comparison groups, and export CSV or raw JSON payloads. Before/After custom groups and named groups can prompt for site domains, which are stored in this browser's localStorage.
+- The script injects a full-screen dashboard and can load ECharts from cdnjs.cloudflare.com; report generation opens a new print window, so pop-ups must be allowed. It also stores exclusions, comparison lists, theme settings, and rolling history in localStorage.
 
 **jsDelivr URL** (paste into DevTools Console, or load via the bookmarklet below):
 
